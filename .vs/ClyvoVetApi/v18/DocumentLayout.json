@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\controllers\\consultationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:controllers\\consultationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\models\\consultation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:models\\consultation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|c:\\users\\rafael 2\\onedrive\\coisas importantes\\fiap\\2026\\challenge\\clyvovetapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490416CE-2D3B-DCFD-3388-5FCEA527A5F5}|ClyvoVetApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-24T15:52:11.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACkAAABAMzMzM5MwwDwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T03:02:06.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAACYAAAAAzszMzMwMwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T03:02:01.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Models\\Pet.cs",
+              "RelativeDocumentMoniker": "Models\\Pet.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Models\\Pet.cs",
+              "RelativeToolTip": "Models\\Pet.cs",
+              "ViewState": "AgIAACsAAAAAAgAAAAACwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T03:01:59.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Consultation.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Models\\Consultation.cs",
+              "RelativeDocumentMoniker": "Models\\Consultation.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Models\\Consultation.cs",
+              "RelativeToolTip": "Models\\Consultation.cs",
+              "ViewState": "AgIAAC8AAACwAAAAAOA9wDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T03:01:55.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\DTOs\\Dtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\Dtos.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\DTOs\\Dtos.cs",
+              "RelativeToolTip": "DTOs\\Dtos.cs",
+              "ViewState": "AgIAAHUAAAAAzMzMzMwhwIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T03:01:44.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAACwAAADAmZmZmdkvwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T03:01:23.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAALIAAACQ/////58wwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T01:10:07.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PetsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Controllers\\PetsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PetsController.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Controllers\\PetsController.cs",
+              "RelativeToolTip": "Controllers\\PetsController.cs",
+              "ViewState": "AgIAAKgAAAAAOjMzM7MZwMEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T01:09:59.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsultationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Controllers\\ConsultationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ConsultationsController.cs",
+              "ToolTip": "C:\\Users\\Rafael 2\\OneDrive\\Coisas importantes\\FIAP\\2026\\Challenge\\ClyvoVetApi\\Controllers\\ConsultationsController.cs",
+              "RelativeToolTip": "Controllers\\ConsultationsController.cs",
+              "ViewState": "AgIAAMYAAAAAZGZmZmYVwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T01:08:43.55Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

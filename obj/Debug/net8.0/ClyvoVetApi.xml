@@ -1,0 +1,203 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ClyvoVetApi</name>
+    </assembly>
+    <members>
+        <member name="T:ClyvoVetApi.Controllers.ConsultationsController">
+            <summary>
+            Controller responsável pelo CRUD de Consultas Veterinárias.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.GetAll">
+            <summary>
+            Retorna todas as consultas cadastradas.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.GetById(System.Int32)">
+            <summary>
+            Retorna uma consulta pelo seu ID.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.GetByPet(System.Int32)">
+            <summary>
+            Retorna todas as consultas de um pet específico.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.GetByVet(System.Int32)">
+            <summary>
+            Retorna todas as consultas de um veterinário específico.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.GetByStatus(System.String)">
+            <summary>
+            Retorna todas as consultas filtradas pelo status (Agendada, Realizada, Cancelada).
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.GetByPeriod(System.DateTime,System.DateTime)">
+            <summary>
+            Retorna todas as consultas dentro de um intervalo de datas.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.Create(ClyvoVetApi.DTOs.CreateConsultationDto)">
+            <summary>
+            Agenda uma nova consulta veterinária.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.Update(System.Int32,ClyvoVetApi.DTOs.UpdateConsultationDto)">
+            <summary>
+            Atualiza os dados de uma consulta existente.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.ConsultationsController.Delete(System.Int32)">
+            <summary>
+            Remove uma consulta pelo ID.
+            </summary>
+        </member>
+        <member name="T:ClyvoVetApi.Controllers.PetsController">
+            <summary>
+            Controller responsável pelo CRUD de Pets (animais de estimação).
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.GetAll">
+            <summary>
+            Retorna todos os pets cadastrados.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.GetById(System.Int32)">
+            <summary>
+            Retorna um pet pelo seu ID.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.GetByTutor(System.Int32)">
+            <summary>
+            Retorna todos os pets de um Tutor específico.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.GetBySpecies(System.String)">
+            <summary>
+            Retorna todos os pets filtrados por espécie (ex: Cachorro, Gato).
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.GetByBreed(System.String)">
+            <summary>
+            Retorna todos os pets filtrados por raça.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.SearchByName(System.String)">
+            <summary>
+            Busca pets pelo nome (pesquisa parcial).
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.Create(ClyvoVetApi.DTOs.CreatePetDto)">
+            <summary>
+            Cadastra um novo pet vinculado a um Tutor.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.Update(System.Int32,ClyvoVetApi.DTOs.UpdatePetDto)">
+            <summary>
+            Atualiza os dados de um pet existente.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.PetsController.Delete(System.Int32)">
+            <summary>
+            Remove um pet pelo ID.
+            </summary>
+        </member>
+        <member name="T:ClyvoVetApi.Controllers.UsersController">
+            <summary>
+            Controller responsável pelo CRUD de Usuários (Tutores e Veterinários).
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.GetAll">
+            <summary>
+            Retorna todos os usuários cadastrados.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.GetById(System.Int32)">
+            <summary>
+            Retorna um usuário pelo seu ID.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.GetByRole(System.String)">
+            <summary>
+            Retorna todos os usuários filtrados pelo papel (Role): 'Tutor' ou 'Veterinario'.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.SearchByName(System.String)">
+            <summary>
+            Retorna todos os usuários cujo nome contenha o termo informado.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.GetByEmail(System.String)">
+            <summary>
+            Retorna um usuário pelo e-mail.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.Create(ClyvoVetApi.DTOs.CreateUserDto)">
+            <summary>
+            Cria um novo usuário (Tutor ou Veterinário).
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.Update(System.Int32,ClyvoVetApi.DTOs.UpdateUserDto)">
+            <summary>
+            Atualiza os dados de um usuário existente.
+            </summary>
+        </member>
+        <member name="M:ClyvoVetApi.Controllers.UsersController.Delete(System.Int32)">
+            <summary>
+            Remove um usuário pelo ID.
+            </summary>
+        </member>
+        <member name="T:ClyvoVetApi.Data.AppDbContext">
+            <summary>
+            Contexto do Entity Framework Core para acesso ao banco de dados Oracle.
+            </summary>
+        </member>
+        <member name="T:ClyvoVetApi.DTOs.CreateUserDto">
+            <summary>DTO para criação de um novo usuário.</summary>
+        </member>
+        <member name="T:ClyvoVetApi.DTOs.UpdateUserDto">
+            <summary>DTO para atualização de um usuário existente.</summary>
+        </member>
+        <member name="T:ClyvoVetApi.DTOs.CreatePetDto">
+            <summary>DTO para criação de um novo pet.</summary>
+        </member>
+        <member name="T:ClyvoVetApi.DTOs.UpdatePetDto">
+            <summary>DTO para atualização de um pet existente.</summary>
+        </member>
+        <member name="T:ClyvoVetApi.DTOs.CreateConsultationDto">
+            <summary>DTO para criação de uma nova consulta.</summary>
+        </member>
+        <member name="T:ClyvoVetApi.DTOs.UpdateConsultationDto">
+            <summary>DTO para atualização de uma consulta existente.</summary>
+        </member>
+        <member name="T:ClyvoVetApi.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:ClyvoVetApi.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ClyvoVetApi.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ClyvoVetApi.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ClyvoVetApi.Models.Consultation">
+            <summary>
+            Representa uma consulta veterinária, vinculando um Pet, seu Tutor e o Veterinário responsável.
+            </summary>
+        </member>
+        <member name="T:ClyvoVetApi.Models.Pet">
+            <summary>
+            Representa um animal de estimação vinculado a um Tutor.
+            </summary>
+        </member>
+        <member name="T:ClyvoVetApi.Models.User">
+            <summary>
+            Representa um usuário do sistema — pode ser um Tutor (dono do pet) ou um Veterinário.
+            </summary>
+        </member>
+    </members>
+</doc>
